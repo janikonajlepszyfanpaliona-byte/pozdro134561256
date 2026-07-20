@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useOnScreen } from './useOnScreen';
+import { avatarUrl } from '@/lib/avatarUrl';
 
 const creators = [
   {
@@ -157,8 +158,9 @@ export default function Creators() {
                 {/* Avatar Image */}
                 <div className="absolute inset-0 rounded-2xl border border-white/10 overflow-hidden backdrop-blur-sm bg-black group-hover:border-white/30 transition-all duration-500">
                   <img
-                    src={creator.avatar}
+                    src={avatarUrl(creator.avatar)}
                     alt={creator.name}
+                    referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
 

@@ -48,13 +48,14 @@ export default function AboutMe() {
   return (
     <section
       id="o-mnie"
-      className="py-16 md:py-24 px-4 bg-black relative overflow-hidden"
+      className="px-4 bg-black relative overflow-hidden flex items-center"
+      style={{ minHeight: '100vh' }}
       ref={ref}
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto w-full">
         {/* Header and Bio */}
         <motion.div
-          className="mb-16 max-w-3xl"
+          className="max-w-3xl"
           variants={containerVariants}
           initial="hidden"
           animate={isVisible ? 'visible' : 'hidden'}

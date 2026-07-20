@@ -1,9 +1,10 @@
 'use client';
 
 import { motion, useMotionValue, useAnimationFrame, useTransform, wrap } from 'framer-motion';
-import { useRef, useState } from 'react';
+import { useRef } from 'react';
 import { useOnScreen } from './useOnScreen';
 import { useLanguage } from '@/context/LanguageContext';
+import { avatarUrl } from '@/lib/avatarUrl';
 
 const creators = [
   { id: 1, name: 'Kubir', avatar: 'https://yt3.googleusercontent.com/ytc/AIdro_mv6CpkNEQTdHHApBEnvWIRhpDED7eHLznLbq29y1m7uAw=s900-c-k-c0x00ffffff-no-rj', url: 'https://www.youtube.com/@Kubirek' },
@@ -45,7 +46,7 @@ function CreatorCard({ creator }: { creator: typeof creators[0] }) {
     >
       <div className="relative flex-shrink-0">
         <img
-          src={creator.avatar}
+          src={avatarUrl(creator.avatar)}
           alt={creator.name}
           loading="lazy"
           draggable={false}

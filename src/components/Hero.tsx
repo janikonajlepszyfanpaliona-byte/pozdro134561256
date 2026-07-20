@@ -55,7 +55,7 @@ export default function Hero() {
     // Calculate target scroll position to center the section vertically
     const targetTop = rect.top + window.scrollY - (window.innerHeight - rect.height) / 2;
     const dist = targetTop - start;
-    const duration = 1200; // Premium, slow and smooth scroll (1.2s)
+    const duration = 400;
     let startTime: number | null = null;
 
     const step = (timestamp: number) => {

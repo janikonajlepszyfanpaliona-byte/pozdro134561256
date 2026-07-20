@@ -25,9 +25,9 @@ export default function Home() {
     <div className="bg-black text-white">
       <Navigation />
       <Hero />
-      <CreatorsCarousel />
-      <Portfolio />
       <AboutMe />
+      <Portfolio />
+      <CreatorsCarousel />
       <QA />
       <Contact />
     </div>

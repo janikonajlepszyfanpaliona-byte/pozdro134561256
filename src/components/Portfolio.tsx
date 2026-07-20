@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useOnScreen } from './useOnScreen';
 import { useLanguage } from '@/context/LanguageContext';
+import { avatarUrl } from '@/lib/avatarUrl';
 
 const portfolioItems = [
   {
@@ -155,7 +156,7 @@ export default function Portfolio() {
                 <div className="p-4 pt-5 pb-5">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                      <img src={item.creatorAvatar} alt={item.creator} className="w-10 h-10 rounded-full object-cover" draggable={false} />
+                      <img src={avatarUrl(item.creatorAvatar)} alt={item.creator} className="w-10 h-10 rounded-full object-cover" draggable={false} />
                       <div className="flex flex-col items-start">
                         <span className="text-white font-bold text-sm leading-tight">{item.creator}</span>
                         <div className="flex items-center gap-1.5 mt-0.5 text-[#AAAAAA] text-xs font-medium">
